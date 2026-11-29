@@ -8,7 +8,7 @@
 
 [**Official website**](https://zeroflow.duckdns.org/) · [Download](https://zeroflow.duckdns.org/) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[![Website](https://img.shields.io/badge/website-hellolio.github.io%2Fzeroflow-0969da)](https://zeroflow.duckdns.org/)
+[![Website](https://img.shields.io/badge/website-zeroflow.duckdns.org-0969da)](https://zeroflow.duckdns.org/)
 [![Latest release](https://img.shields.io/github/v/release/hellolio/zeroflow?color=2ea043)](https://zeroflow.duckdns.org/)
 [![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-black?logo=apple&logoColor=white)](https://zeroflow.duckdns.org/)
 [![Sponsor](https://img.shields.io/github/sponsors/hellolio?color=db61a2&logo=github&logoColor=white)](https://github.com/sponsors/hellolio)
@@ -29,7 +29,7 @@ Compared to AltTab (a window switcher) and Maccy (a clipboard manager), Zeroflow
 
 | | |
 |---|---|
-| **Website** | [hellolio.github.io/zeroflow](https://zeroflow.duckdns.org/) |
+| **Website** | [zeroflow.duckdns.org](https://zeroflow.duckdns.org/) |
 | **Download** | [Official website](https://zeroflow.duckdns.org/) |
 | **Source** | [github.com/hellolio/zeroflow](https://github.com/hellolio/zeroflow) |
 | **Issues** | [Report a bug](https://github.com/hellolio/zeroflow/issues) |

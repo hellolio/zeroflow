@@ -8,7 +8,7 @@
 
 [**官网**](https://zeroflow.duckdns.org/) · [下载](https://zeroflow.duckdns.org/) · [English](README.md) · [日本語](README.ja.md)
 
-[![Website](https://img.shields.io/badge/website-hellolio.github.io%2Fzeroflow-0969da)](https://zeroflow.duckdns.org/)
+[![Website](https://img.shields.io/badge/website-zeroflow.duckdns.org-0969da)](https://zeroflow.duckdns.org/)
 [![Latest release](https://img.shields.io/github/v/release/hellolio/zeroflow?color=2ea043)](https://zeroflow.duckdns.org/)
 [![macOS 14.0+](https://img.shields.io/badge/macOS-14.0%2B-black?logo=apple&logoColor=white)](https://zeroflow.duckdns.org/)
 [![Sponsor](https://img.shields.io/github/sponsors/hellolio?color=db61a2&logo=github&logoColor=white)](https://github.com/sponsors/hellolio)
@@ -29,7 +29,7 @@
 
 | | |
 |---|---|
-| **官网** | [hellolio.github.io/zeroflow](https://zeroflow.duckdns.org/) |
+| **官网** | [zeroflow.duckdns.org](https://zeroflow.duckdns.org/) |
 | **下载** | [官方网站](https://zeroflow.duckdns.org/) |
 | **源码** | [github.com/hellolio/zeroflow](https://github.com/hellolio/zeroflow) |
 | **反馈** | [报告问题](https://github.com/hellolio/zeroflow/issues) |
